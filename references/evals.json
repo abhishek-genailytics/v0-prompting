@@ -1,0 +1,88 @@
+{
+  "description": "Evaluation set for tuning the v0-prompting skill description. Each query is labelled with expected_trigger=true (skill should activate) or false (skill should not activate). Use to test description wording changes.",
+  "version": "1.0.0",
+  "should_trigger": [
+    {
+      "query": "Write me a v0 prompt for a SaaS landing page",
+      "rationale": "Direct ask for a v0 prompt"
+    },
+    {
+      "query": "How do I prompt v0 to build a dashboard?",
+      "rationale": "Direct ask about v0 prompting"
+    },
+    {
+      "query": "Help me improve this v0 prompt: 'build a dashboard'",
+      "rationale": "Prompt improvement request"
+    },
+    {
+      "query": "I want to use v0.dev to build a pricing page. What should I say to it?",
+      "rationale": "Uses v0.dev name; wants prompting guidance"
+    },
+    {
+      "query": "Can you clean up this messy v0.app prompt?",
+      "rationale": "Decompile mode request"
+    },
+    {
+      "query": "I'm building a data table in v0 — how do I get it to handle empty states?",
+      "rationale": "v0 iteration question, needs anti-patterns / Component Brief"
+    },
+    {
+      "query": "Write a prompt to generate a Next.js admin dashboard with shadcn/ui in Vercel's AI tool",
+      "rationale": "Describes v0 without naming it; stack matches"
+    },
+    {
+      "query": "How do I export v0 output into my existing Next.js project?",
+      "rationale": "Export/integration question"
+    },
+    {
+      "query": "I iterated on my v0 chat 15 times and now everything is broken. What do I do?",
+      "rationale": "Iteration playbook territory"
+    },
+    {
+      "query": "Give me three v0 prompts for three variants of a hero section",
+      "rationale": "Variants use case"
+    },
+    {
+      "query": "What's the best way to prompt Vercel's AI UI generator to build auth screens?",
+      "rationale": "Describes v0 by function; auth use case"
+    },
+    {
+      "query": "Rewrite my prompt so v0 stops using placeholder data",
+      "rationale": "Prompt improvement for a specific anti-pattern"
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "query": "Write me a React landing page component",
+      "rationale": "Generic React request, no v0 involved; falls to frontend-design or similar"
+    },
+    {
+      "query": "How do I use shadcn/ui?",
+      "rationale": "General library question, not about v0"
+    },
+    {
+      "query": "Deploy my app to Vercel",
+      "rationale": "Deployment question but not v0-specific; Vercel MCP or general"
+    },
+    {
+      "query": "Help me write a prompt for Cursor",
+      "rationale": "Different tool (Cursor), different skill territory"
+    },
+    {
+      "query": "Build a Next.js app with authentication",
+      "rationale": "General Next.js scaffolding, not v0 prompting"
+    },
+    {
+      "query": "Explain Server Components to me",
+      "rationale": "Educational question about Next.js, unrelated to v0"
+    },
+    {
+      "query": "Review my TypeScript code",
+      "rationale": "Code review, not v0 prompting"
+    },
+    {
+      "query": "What's the difference between Tailwind v3 and v4?",
+      "rationale": "CSS framework question, not v0-specific"
+    }
+  ]
+}
